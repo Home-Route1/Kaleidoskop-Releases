@@ -1,24 +1,24 @@
-Kaleidoskop – license for the released program files
+MIT License
 
 Copyright (c) 2026 Steffen Berg
 
-This license covers the released program files of Kaleidoskop: the Linux programs, the Android app (APK),
-the browser version (HTML file), the glass-piece data and the accompanying documents.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-You may, free of charge:
-- use the program files privately and commercially, on any number of devices;
-- pass them on to others, unchanged and free of charge, together with this license and
-  THIRD-PARTY-NOTICES.md.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-You may not:
-- sell the program files or charge for passing them on;
-- pass on modified versions or present the program as your own work.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-The program files are provided "as is", without warranty of any kind. To the extent permitted by law, the
-author is not liable for any damage arising from their use.
-
-Kaleidoskop contains open-source components. Their licenses are listed in THIRD-PARTY-NOTICES.md; they take
-precedence over this license for those components.
-
-Kaleidoskop was created with substantial help from an AI assistant (Claude by Anthropic); see
-"How this was made" in README.md.
+Note: most of this software was written with the help of an AI assistant (Claude by Anthropic);
+see "How this was made" in README.md.

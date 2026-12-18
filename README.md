@@ -9,8 +9,8 @@ vivid colors, made for OLED screens.
 ![Mirror tunnel](images/tunnel.png)
 ![Classic kaleidoscope](images/classic.png)
 
-This repository contains the releases only. Download the files from the
-[Releases](https://github.com/Home-Route1/Kaleidoskop-Releases/releases) page.
+Download the program files from the [Releases](https://github.com/Home-Route1/Kaleidoskop-Releases/releases) page. Kaleidoskop is open source:
+the source code is in [Kaleidoskop-Source](https://github.com/Home-Route1/Kaleidoskop-Source).
 
 ## Downloads
 
@@ -64,6 +64,6 @@ Blender; the program contains no third-party artwork apart from the fonts listed
 
 ## License
 
-The program files are free to use and to pass on unchanged – see [LICENSE](LICENSE). The source code is not
-published. Kaleidoskop is built on open-source components; their licenses and notices are collected in
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Kaleidoskop is open source under the MIT License – see [LICENSE](LICENSE). The source code is in
+[Kaleidoskop-Source](https://github.com/Home-Route1/Kaleidoskop-Source). Kaleidoskop is built on open-source components; their licenses and notices are
+collected in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
